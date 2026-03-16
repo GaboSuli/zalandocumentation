@@ -3,6 +3,10 @@ Laravel készitése:
 vagy
 - composer create-project --prefer-dist laravel/laravel (neve a projectnek) "12.*"
 
+Hogy ha nincs "vendor" mappa, akkor:
+
+- composer install
+
 Api:
 - php artisan install:api
 
