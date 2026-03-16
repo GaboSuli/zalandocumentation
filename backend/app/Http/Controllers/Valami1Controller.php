@@ -59,7 +59,7 @@ class Valami1Controller extends Controller
 
     public function update(Request $request, string $id) # Ez az adat modosito funkciókra van.
     {
-        $valami1 = valami1::find($id); # Megkeresed itt a változtatni való adatot.
+        $valami1 = valami1::find($id)->first(); # Megkeresed itt a változtatni való adatot.
         if (empty($valami1)) # Meg nézed létezik-e.
         {
             return response(["message"=>"nincs ilyen adat"],404);
@@ -74,15 +74,15 @@ class Valami1Controller extends Controller
         {
             return response(["errors"=>$validator->errors()->toArray()],400);
         }
-        if (empty($request->nev)) # Igy kezeled hogy kell-e vagy nem módositani valamit.
+        if (!empty($request->nev)) # Igy kezeled hogy kell-e vagy nem módositani valamit.
         {
             $valami1->nev = $request->nev;
         }
-        if (empty($request->szam)) # Igy kezeled hogy kell-e vagy nem módositani valamit.
+        if (!empty($request->szam)) # Igy kezeled hogy kell-e vagy nem módositani valamit.
         {
             $valami1->szam = $request->szam;
         }
-        if (empty($request->valamikor)) # Igy kezeled hogy kell-e vagy nem módositani valamit.
+        if (!empty($request->valamikor)) # Igy kezeled hogy kell-e vagy nem módositani valamit.
         {
             $valami1->valamikor = $request->valamikor;
         }
@@ -92,10 +92,12 @@ class Valami1Controller extends Controller
 
     public function destroy(string $id)
     {
-        $valami1 = valami1::find($id); # Megkeresed itt a kitörölni való adatot.
+        $valami1 = valami1::find($id)->first(); # Megkeresed itt a kitörölni való adatot.
         if (empty($valami1)) # Meg nézed létezik-e.
         {
             return response(["message"=>"nincs ilyen adat"],404);
         }
+        $valami1->delete(); # Le töröljük az adatot.
+        return response(["message"=>"sikeres mentés"],201); # Illö vissza adni ilyenkor is response-t.
     }
 }
