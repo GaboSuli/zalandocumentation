@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeasedefault\\adatbaziskezelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|solutionrelative:databeasedefault\\adatbaziskezelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|c:\\users\\beleczky_gabor\\documents\\visstudio\\projects\\parfum\\databeasedefault\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|solutionrelative:databeasedefault\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeasedefault\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|solutionrelative:databeasedefault\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeasedefault\\perfume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2966FDA-8B62-4E68-895D-59B4326AD26E}|databeaseDefault\\databeaseDefault.csproj|solutionrelative:databeasedefault\\perfume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Perfume.cs",
+              "DocumentMoniker": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\Perfume.cs",
+              "RelativeDocumentMoniker": "databeaseDefault\\Perfume.cs",
+              "ToolTip": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\Perfume.cs",
+              "RelativeToolTip": "databeaseDefault\\Perfume.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:25:27.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdatbazisKezelo.cs",
+              "DocumentMoniker": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\AdatbazisKezelo.cs",
+              "RelativeDocumentMoniker": "databeaseDefault\\AdatbazisKezelo.cs",
+              "ToolTip": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\AdatbazisKezelo.cs",
+              "RelativeToolTip": "databeaseDefault\\AdatbazisKezelo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T09:07:41.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "databeaseDefault\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\MainWindow.xaml.cs",
+              "RelativeToolTip": "databeaseDefault\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T12:48:27.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "databeaseDefault\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\beleczky_gabor\\Documents\\visStudio\\projects\\parfum\\databeaseDefault\\MainWindow.xaml",
+              "RelativeToolTip": "databeaseDefault\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-30T12:48:28.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

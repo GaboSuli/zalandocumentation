@@ -1,0 +1,17 @@
+﻿<Window x:Class="databeaseDefault.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:databeaseDefault"
+        mc:Ignorable="d"
+        Title="ParfumCenter Parfumeria" Height="450" Width="800" ResizeMode="NoResize">
+    <Grid>
+        <Label Content="Type" HorizontalAlignment="Left" Margin="32,40,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="TipusComboBox" Margin="32,71,0,0" HorizontalAlignment="Left" Width="198" Height="32" VerticalAlignment="Top"/>
+        <Label Content="Maximum Price" HorizontalAlignment="Left" Margin="32,150,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="MaxArInput" HorizontalAlignment="Left" Margin="32,176,0,0" TextWrapping="Wrap" Text="&#xD;&#xA;" VerticalAlignment="Top" Width="198" Height="22"/>
+        <Button x:Name="KeresesGomb" Content="Search" HorizontalAlignment="Left" Margin="32,256,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.435,0.378" Width="198" Height="56" Click="KeresesGomb_Click"/>
+        <DataGrid x:Name="DataGrid1" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="266,10,0,0" HorizontalAlignment="Left" Width="524" Height="414" VerticalAlignment="Top"/>
+    </Grid>
+</Window>
